@@ -1,0 +1,9 @@
+.outer__container {
+    background-image: url("/bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.inner__container {
+    height: 430px;
+}
